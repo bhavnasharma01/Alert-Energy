@@ -20,11 +20,10 @@ const deadlines = [
 ];
 ---
 
-<BaseLayout title="Alert Energy - Regulated Benchmarking, Resolved">
+<BaseLayout title="Alert Energy - Your Outsourced Energy Management Team">
 
-  <!-- HERO -->
+  <!-- SECTION 1: HERO -->
   <section class="relative bg-navy-500 overflow-hidden">
-    <!-- Subtle grid pattern -->
     <div class="absolute inset-0 opacity-5">
       <div class="absolute inset-0" style="background-image: linear-gradient(rgba(255,255,255,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.1) 1px, transparent 1px); background-size: 60px 60px;"></div>
     </div>
@@ -33,27 +32,131 @@ const deadlines = [
       <div class="max-w-3xl">
         <p class="text-white/80 font-semibold text-sm uppercase tracking-widest mb-4">Your Energy Management Partners Since 2014</p>
         <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-          Energy benchmarking<br/>
-          <span class="text-white/80">without the headache.</span>
+          Your outsourced energy management team.
         </h1>
         <p class="text-navy-200 text-lg md:text-xl leading-relaxed mb-10 max-w-2xl">
-          We have helped owners of millions of square feet of commercial, multifamily, and industrial buildings
-          manage all aspects of energy management and reporting. Let us take care of it for you too.
+          From regulated benchmarking and energy audits to commissioning and M&V -- we handle the energy side so you can focus on running your buildings. With upcoming benchmarking deadlines approaching, now is a good time to talk.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 bg-white text-navy-600 font-semibold rounded-lg hover:bg-navy-50 transition-colors text-lg">
             Let's Talk About Your Building
           </a>
-          <a href="/benchmarking" class="inline-flex items-center justify-center px-8 py-4 border-2 border-navy-300 text-navy-200 font-semibold rounded-lg hover:border-white hover:text-white transition-colors text-lg">
-            See How We Work
+          <a href="/services" class="inline-flex items-center justify-center px-8 py-4 border-2 border-navy-300 text-navy-200 font-semibold rounded-lg hover:border-white hover:text-white transition-colors text-lg">
+            See Our Services
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- COMPLIANCE CLOCK -->
-  <section class="bg-white py-16 border-b border-navy-100">
+  <!-- SECTION 2: SERVICES OVERVIEW -->
+  <section class="bg-white py-20 border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">How We Help Building Owners</h2>
+        <p class="text-navy-500 max-w-2xl mx-auto">Whether you need help with one building or an entire portfolio, we cover the full spectrum of energy management services.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Energy Audits -->
+        <a href="/services#energy-audits" class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:border-navy-300 transition-colors group">
+          <div class="w-10 h-10 bg-navy-100 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Energy Audits</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Comprehensive ASHRAE-level audits that find real savings.</p>
+          <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </span>
+        </a>
+
+        <!-- Benchmarking & Compliance -->
+        <a href="/services#benchmarking" class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:border-navy-300 transition-colors group">
+          <div class="w-10 h-10 bg-navy-100 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+          </div>
+          <div class="flex items-center gap-2 mb-2">
+            <h3 class="font-heading text-lg font-bold text-navy-800">Benchmarking & Compliance</h3>
+            <span class="bg-navy-100 text-navy-600 text-xs px-2 py-0.5 rounded-full whitespace-nowrap">Deadline campaign active</span>
+          </div>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Regulated filings handled end to end.</p>
+          <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </span>
+        </a>
+
+        <!-- Commissioning -->
+        <a href="/services#commissioning" class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:border-navy-300 transition-colors group">
+          <div class="w-10 h-10 bg-navy-100 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Commissioning</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Verify your building performs as designed.</p>
+          <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </span>
+        </a>
+
+        <!-- Measurement & Verification -->
+        <a href="/services#measurement-verification" class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:border-navy-300 transition-colors group">
+          <div class="w-10 h-10 bg-navy-100 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Measurement & Verification</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">IPMVP-standard data you can trust.</p>
+          <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </span>
+        </a>
+
+        <!-- Energy Efficiency Design -->
+        <a href="/services#energy-efficiency" class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:border-navy-300 transition-colors group">
+          <div class="w-10 h-10 bg-navy-100 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Energy Efficiency Design</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Upgrades that fit your building and budget.</p>
+          <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </span>
+        </a>
+
+        <!-- Energy Economics -->
+        <a href="/services#energy-economics" class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:border-navy-300 transition-colors group">
+          <div class="w-10 h-10 bg-navy-100 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Energy Economics</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Smarter decisions about how you buy and use energy.</p>
+          <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: COMPLIANCE COUNTDOWN -->
+  <section class="bg-slate-50 py-16">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-10">
         <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">Upcoming Compliance Deadlines</h2>
@@ -62,7 +165,7 @@ const deadlines = [
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
         {deadlines.map((d) => (
-          <div class="bg-navy-50 rounded-xl p-5 text-center border border-navy-100 hover:border-navy-400 transition-colors">
+          <div class="bg-white rounded-xl p-5 text-center border border-slate-100 hover:border-navy-400 transition-colors">
             <p class="text-navy-800 font-semibold text-sm mb-1">{d.city}</p>
             <p class="text-navy-500 font-heading text-2xl font-bold mb-1">{d.date}</p>
             <p class="text-navy-400 text-xs">{d.regulation}</p>
@@ -78,10 +181,76 @@ const deadlines = [
           </div>
         ))}
       </div>
+
+      <div class="text-center mt-8">
+        <a href="/benchmarking" class="text-navy-500 font-semibold hover:text-navy-600 transition-colors inline-flex items-center gap-1">
+          Need help meeting a deadline?
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+        </a>
+      </div>
     </div>
   </section>
 
-  <!-- WHY ALERT ENERGY - 3 TRUST PILLARS -->
+  <!-- SECTION 4: TESTIMONIALS -->
+  <section class="bg-white py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">What Our Clients Say</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- James -->
+        <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">$200K recovered in utility costs</span>
+          <blockquote class="text-navy-600 leading-relaxed mb-6">
+            "Alert Energy stepped in and untangled a mess with our metering that let us go back and recover over $200K in utility costs from tenants. They spotted a laundry list of issues with our HVAC and electrical gear just by walking the property -- stuff that wasn't in their contract. Solid crew."
+          </blockquote>
+          <div>
+            <p class="text-navy-800 font-semibold text-sm">James</p>
+            <p class="text-navy-400 text-sm">Director of Facilities, Las Vegas</p>
+          </div>
+        </div>
+
+        <!-- David -->
+        <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Systems still performing after 10+ years</span>
+          <blockquote class="text-navy-600 leading-relaxed mb-6">
+            "Their collaborative approach with our tenants -- identifying issues and developing mutually agreeable solutions -- was particularly noteworthy. A decade later, the mechanical and solar hot water systems they installed continue to perform reliably."
+          </blockquote>
+          <div>
+            <p class="text-navy-800 font-semibold text-sm">David</p>
+            <p class="text-navy-400 text-sm">Building Developer and Owner, Toronto</p>
+          </div>
+        </div>
+
+        <!-- Susan -->
+        <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Full portfolio benchmarking handled</span>
+          <blockquote class="text-navy-600 leading-relaxed mb-6">
+            "We were facing an overwhelming volume of government-mandated benchmarking requirements across our portfolio. Alert Energy assumed full responsibility for the reporting process, allowing our team to refocus on core operational priorities."
+          </blockquote>
+          <div>
+            <p class="text-navy-800 font-semibold text-sm">Susan</p>
+            <p class="text-navy-400 text-sm">Facilities Manager, Multi-Site Big Box Retailer, Atlanta</p>
+          </div>
+        </div>
+
+        <!-- Daren -->
+        <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Energy savings without compromising heritage character</span>
+          <blockquote class="text-navy-600 leading-relaxed mb-6">
+            "Our hotel is a unique heritage property offering luxury accommodations. Alert Energy helped us achieve meaningful energy savings while preserving the aesthetic and comfort our guests expect."
+          </blockquote>
+          <div>
+            <p class="text-navy-800 font-semibold text-sm">Daren</p>
+            <p class="text-navy-400 text-sm">Director of Operations, Washington DC</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: WHY TRUST US -->
   <section class="bg-slate-50 py-20">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-14">
@@ -99,8 +268,7 @@ const deadlines = [
           </div>
           <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We Get the Numbers Right</h3>
           <p class="text-navy-500 leading-relaxed">
-            We use IPMVP standards on every project, which means your data holds up under scrutiny.
-            No shortcuts, no guesswork -- just solid numbers you can rely on.
+            We use IPMVP standards on every project, which means your data holds up under scrutiny. No shortcuts, no guesswork -- just solid numbers you can rely on.
           </p>
         </div>
 
@@ -108,14 +276,12 @@ const deadlines = [
         <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-100">
           <div class="w-12 h-12 bg-navy-100 rounded-lg flex items-center justify-center mb-5">
             <svg class="w-6 h-6 text-navy-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
             </svg>
           </div>
-          <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We Know the Rules</h3>
+          <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We Know the Regulations</h3>
           <p class="text-navy-500 leading-relaxed">
-            Every city has its own regulations, portals, and quirks. We have worked across cities in the US and Canada,
-            and our network of trusted providers means we can support your building wherever it is.
+            Building codes, performance standards, permitting requirements across the US and Canada. We have seen it all, and our trusted network of providers means we can support your building wherever it is.
           </p>
         </div>
 
@@ -123,20 +289,19 @@ const deadlines = [
         <div class="bg-white rounded-xl p-8 shadow-sm border border-slate-100">
           <div class="w-12 h-12 bg-navy-100 rounded-lg flex items-center justify-center mb-5">
             <svg class="w-6 h-6 text-navy-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
             </svg>
           </div>
-          <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We Grow With You</h3>
+          <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We See the Full Picture</h3>
           <p class="text-navy-500 leading-relaxed">
-            Benchmarking is just the starting point. When you are ready for auditing, commissioning,
-            or bigger energy projects, we are here for that too.
+            From auditing to efficiency to compliance, we connect the dots across your building's energy lifecycle. No siloed thinking.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CLIENT TRUST BAND -->
+  <!-- SECTION 6: CLIENT LOGOS -->
   <section class="bg-white py-16 border-y border-slate-100">
     <div class="max-w-6xl mx-auto px-6">
       <p class="text-center text-navy-400 text-sm font-medium uppercase tracking-widest mb-10">Some of the teams we have worked with</p>
@@ -155,12 +320,12 @@ const deadlines = [
     </div>
   </section>
 
-  <!-- HOW WE WORK - PROCESS -->
+  <!-- SECTION 7: HOW WE WORK -->
   <section class="bg-slate-50 py-20">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-14">
         <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">How It Works</h2>
-        <p class="text-navy-500 max-w-xl mx-auto">We keep things simple. From our first chat to your filed report, we do the heavy lifting so you don't have to.</p>
+        <p class="text-navy-500 max-w-xl mx-auto">We keep things simple. From our first conversation to delivering results, we do the heavy lifting.</p>
       </div>
 
       <div class="grid md:grid-cols-4 gap-6">
@@ -168,42 +333,59 @@ const deadlines = [
           <div class="w-10 h-10 bg-navy-500 text-white font-bold rounded-full flex items-center justify-center mb-4">1</div>
           <h3 class="font-semibold text-navy-800 mb-2">Quick Chat</h3>
           <p class="text-navy-500 text-sm leading-relaxed">
-            A 15-minute call to learn about your building, where it is, and when your deadline is. No pressure, just a conversation.
+            A 15-minute call to learn about your building, your situation, and what you need. No pressure, just a conversation.
           </p>
         </div>
         <div class="relative">
           <div class="w-10 h-10 bg-navy-500 text-white font-bold rounded-full flex items-center justify-center mb-4">2</div>
-          <h3 class="font-semibold text-navy-800 mb-2">We Gather the Data</h3>
+          <h3 class="font-semibold text-navy-800 mb-2">We Assess Your Situation</h3>
           <p class="text-navy-500 text-sm leading-relaxed">
-            We collect your utility bills, building details, and any past filings. We deal with the utility companies so you don't have to.
+            We review your building's data, systems, and compliance status to understand what needs attention.
           </p>
         </div>
         <div class="relative">
           <div class="w-10 h-10 bg-navy-500 text-white font-bold rounded-full flex items-center justify-center mb-4">3</div>
-          <h3 class="font-semibold text-navy-800 mb-2">We Crunch the Numbers</h3>
+          <h3 class="font-semibold text-navy-800 mb-2">We Do the Work</h3>
           <p class="text-navy-500 text-sm leading-relaxed">
-            We enter everything into <a href="https://www.energystar.gov/buildings/benchmark" target="_blank" rel="noopener" class="text-navy-500 hover:text-navy-600 underline">ENERGY STAR Portfolio Manager</a>, check the scores, and get your compliance submission ready.
+            Whether it is filing benchmarking reports, conducting audits, or designing upgrades -- we handle it.
           </p>
         </div>
         <div class="relative">
           <div class="w-10 h-10 bg-navy-500 text-white font-bold rounded-full flex items-center justify-center mb-4">4</div>
           <h3 class="font-semibold text-navy-800 mb-2">You Get Clear Answers</h3>
           <p class="text-navy-500 text-sm leading-relaxed">
-            You get your benchmarking report plus honest, practical advice on where your building can do better.
+            You get a clear report with practical, honest recommendations on what to do next.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- BOTTOM CTA -->
+  <!-- SECTION 8: BENCHMARKING BANNER -->
+  <section class="bg-navy-100 py-10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 text-center md:text-left">
+        <div class="flex items-center gap-3">
+          <svg class="w-6 h-6 text-navy-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <p class="text-navy-800 font-semibold">Benchmarking deadline approaching? <span class="font-normal text-navy-600">We can handle your 2026 filing end to end.</span></p>
+        </div>
+        <a href="/benchmarking" class="inline-flex items-center px-6 py-3 bg-navy-500 text-white font-semibold rounded-lg hover:bg-navy-600 transition-colors whitespace-nowrap">
+          See Our Benchmarking Service
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: BOTTOM CTA -->
   <section class="bg-navy-500 py-20">
     <div class="max-w-3xl mx-auto px-6 text-center">
       <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mb-4">
-        Let's get ahead of your deadline.
+        Ready to talk about your building?
       </h2>
       <p class="text-navy-200 text-lg mb-8 max-w-xl mx-auto">
-        Whether you need a first-time filing, independent data verification, or a second opinion on last year's submission, we would love to help.
+        Whether you need help with benchmarking, an energy audit, or a bigger conversation about your building's performance, we are here.
       </p>
       <a href="/contact" class="inline-flex items-center px-8 py-4 bg-white text-navy-600 font-semibold rounded-lg hover:bg-navy-50 transition-colors text-lg">
         Start a Conversation
