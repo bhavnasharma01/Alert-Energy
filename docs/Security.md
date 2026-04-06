@@ -2,26 +2,38 @@
 
 ## Overview
 
-The Alert Energy website is a static site with a minimal attack surface. There is no server-side code, no database, no authentication, and no user data storage.
+The Alert Energy website is a static site with a minimal attack surface. There is no server-side code beyond a single Netlify background function, no database, no authentication, and no user data stored on the site itself.
 
 ## Current Security Posture
 
 ### Static Site Advantages
-- No server-side code to exploit
-- No database or data store
+- No server-side code to exploit (static HTML/CSS output)
+- No database or persistent data store on-site
 - No user sessions or authentication
 - Content served entirely from CDN (Netlify)
 - HTTPS enforced via Netlify
 
 ### Form Handling
-- Contact form submissions are handled by Formspree (third-party service)
-- No form data is stored on the site itself
-- Formspree handles CSRF protection and spam filtering
-- The form action URL (`https://formspree.io/f/YOUR_FORM_ID`) must be configured before launch
+- Contact form submissions are handled by **Netlify Forms** (built-in to Netlify platform)
+- Netlify Forms provides CSRF protection and spam filtering automatically
+- A honeypot field (`bot-field`) is included for additional spam prevention
+- Form data is stored in Netlify's dashboard and forwarded via email to gb@alertenergy.net
+- Form data is also logged to a Google Sheet via a serverless function
+
+### Serverless Function Security
+- `submission-created.mjs` is an event-triggered background function (not publicly callable in production)
+- In production, Netlify invokes it internally when a form submission arrives -- no public HTTP endpoint
+- Google Sheets API credentials are stored as Netlify environment variables, never in code
+- The function uses zero external npm dependencies (JWT signing via Node.js built-in `crypto`)
+
+### Calendly Integration
+- Calendly widget loaded from `assets.calendly.com` (official Calendly CDN)
+- GDPR cookie banner suppressed -- Calendly's own privacy policy applies
+- Widget receives only name and email from the form (prefill data)
 
 ### Client-Side JavaScript
-- Minimal JS footprint: mobile menu toggle and form submission stub only
-- No third-party JavaScript libraries loaded
+- Minimal JS footprint: mobile menu toggle, form submission handler, Calendly initialization
+- No third-party JavaScript libraries loaded (besides Calendly widget script)
 - No analytics or tracking scripts (yet)
 - Google Fonts loaded from Google CDN
 
@@ -30,16 +42,25 @@ The Alert Energy website is a static site with a minimal attack surface. There i
 - No file uploads
 - All content is static and authored by the Alert Energy team
 
+## Environment Variables
+
+These are stored in Netlify's environment variable system (encrypted at rest, not in source code):
+
+| Variable | Sensitivity | Purpose |
+|----------|-------------|---------|
+| `GOOGLE_SHEET_ID` | Low | Identifies which Google Sheet to write to |
+| `GOOGLE_SERVICE_EMAIL` | Medium | Service account identity |
+| `GOOGLE_PRIVATE_KEY` | **High** | Service account private key -- never expose |
+
 ## Recommendations Before Launch
 
-1. **Configure Formspree** -- Replace `YOUR_FORM_ID` in `contact.astro` with a real Formspree endpoint
-2. **HTTPS** -- Netlify provides free SSL certificates automatically
-3. **Headers** -- Consider adding security headers via Netlify `_headers` file:
+1. **HTTPS** -- Netlify provides free SSL certificates automatically
+2. **Headers** -- Consider adding security headers via Netlify `_headers` file:
    - `X-Frame-Options: DENY`
    - `X-Content-Type-Options: nosniff`
    - `Referrer-Policy: strict-origin-when-cross-origin`
-4. **Calendly embed** -- When adding the Calendly widget, ensure it is loaded from `calendly.com` only
-5. **Email address exposure** -- `info@alertenergy.net` is visible in the HTML. Consider a contact form-only approach if spam becomes an issue.
+3. **Google Sheet permissions** -- The intake form sheet should be restricted to the service account and Alert Energy team members (not "anyone with link" in production)
+4. **Email address exposure** -- `info@alertenergy.net` is visible in the HTML. Consider a contact form-only approach if spam becomes an issue.
 
 ## Future Considerations
 

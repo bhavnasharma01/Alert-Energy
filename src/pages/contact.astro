@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Get in Touch - Alert Energy" description="Get in touch with Alert Energy. Book a 15-minute call to discuss your building's regulated benchmarking and energy management needs.">
+<BaseLayout title="Get in Touch - Alert Energy" description="Get in touch with Alert Energy. Book a 30-minute call to discuss your building's regulated benchmarking and energy management needs.">
 
   <!-- HERO -->
   <section class="bg-navy-500 py-20">
@@ -13,21 +13,41 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           Let's talk about your building.
         </h1>
         <p class="text-navy-200 text-lg leading-relaxed">
-          Tell us a bit about your building and what you need help with. We will get back to you within
-          one business day -- no hard sell, just a friendly conversation about where you stand.
+          Tell us a bit about your building and what you need help with, then pick a time for a quick call.
+          No hard sell, just a friendly conversation about where you stand.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- FORM + INFO -->
-  <section class="bg-white py-20">
+  <!-- STEP INDICATOR -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex items-center gap-3 text-sm">
+        <div id="step1-indicator" class="flex items-center gap-2 text-navy-700 font-semibold">
+          <span class="w-6 h-6 bg-navy-500 text-white text-xs font-bold rounded-full flex items-center justify-center">1</span>
+          Your Details
+        </div>
+        <svg class="w-4 h-4 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        <div id="step2-indicator" class="flex items-center gap-2 text-slate-400">
+          <span class="w-6 h-6 bg-slate-200 text-slate-500 text-xs font-bold rounded-full flex items-center justify-center">2</span>
+          Schedule a Call
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 1: FORM + SIDEBAR -->
+  <section id="step1" class="bg-white py-20">
     <div class="max-w-6xl mx-auto px-6">
       <div class="grid lg:grid-cols-5 gap-12">
 
         <!-- Form -->
         <div class="lg:col-span-3">
-          <form id="contact-form" class="space-y-6" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <form id="contact-form" name="contact-form" class="space-y-6" data-netlify="true" netlify-honeypot="bot-field" method="POST">
+            <!-- Honeypot for spam bots -->
+            <p class="hidden"><label>Don't fill this out: <input name="bot-field" /></label></p>
+
             <div class="grid sm:grid-cols-2 gap-6">
               <div>
                 <label for="name" class="block text-sm font-medium text-navy-700 mb-2">Full Name *</label>
@@ -87,7 +107,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                 </select>
               </div>
               <div>
-                <label for="compliance-status" class="block text-sm font-medium text-navy-700 mb-2">Benchmarking Compliance Status</label>
+                <label for="compliance-status" class="block text-sm font-medium text-navy-700 mb-2">Where are you with benchmarking?</label>
                 <select id="compliance-status" name="compliance_status"
                   class="w-full px-4 py-3 border border-slate-300 rounded-lg text-navy-800 focus:ring-2 focus:ring-navy-400 focus:border-navy-400 outline-none transition-colors bg-white">
                   <option value="">Select status</option>
@@ -95,6 +115,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                   <option value="filed-before">Filed before, need help this year</option>
                   <option value="unsure">Not sure if previous filings are accurate</option>
                   <option value="overdue">Behind on benchmarking compliance / overdue</option>
+                  <option value="not-applicable">Not applicable -- I'm looking for other energy services</option>
                 </select>
               </div>
             </div>
@@ -106,27 +127,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                 placeholder="Any details about your building, your timeline, or questions you have..."></textarea>
             </div>
 
-            <button type="submit"
-              class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 bg-navy-500 text-white font-semibold rounded-lg hover:bg-navy-600 transition-colors text-lg">
-              Submit & Book a Call
-            </button>
+            <div class="flex items-center gap-4">
+              <button type="submit" id="submit-btn"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-navy-500 text-white font-semibold rounded-lg hover:bg-navy-600 transition-colors text-lg">
+                Next -- Schedule a Call
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </button>
+            </div>
 
             <p class="text-navy-400 text-xs">
               We will respond within one business day. Your information is kept confidential.
             </p>
           </form>
 
-          <!-- Success message (hidden by default) -->
-          <div id="form-success" class="hidden bg-green-50 border border-green-200 rounded-xl p-8 text-center">
-            <svg class="w-12 h-12 text-green-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            <h3 class="font-heading text-xl font-bold text-green-800 mb-2">Thank You!</h3>
-            <p class="text-green-700 mb-4">We have received your information and will be in touch within one business day.</p>
-            <p class="text-green-600 text-sm">Want to get started sooner? Book a call directly:</p>
-            <a href="#calendly" class="inline-flex items-center mt-3 px-6 py-3 bg-navy-500 text-white font-semibold rounded-lg hover:bg-navy-600 transition-colors">
-              Schedule a 15-Minute Call
-            </a>
+          <!-- Submission error (hidden by default) -->
+          <div id="form-error" class="hidden bg-red-50 border border-red-200 rounded-xl p-6 mt-4">
+            <p class="text-red-700 text-sm font-medium">Something went wrong submitting the form. Please try again, or email us directly at <a href="mailto:info@alertenergy.net" class="underline">info@alertenergy.net</a>.</p>
           </div>
         </div>
 
@@ -163,11 +179,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             <div class="space-y-4">
               <div class="flex items-start gap-3">
                 <div class="w-6 h-6 bg-navy-500 text-white text-xs font-bold rounded-full flex items-center justify-center shrink-0 mt-0.5">1</div>
-                <p class="text-navy-600 text-sm">We read through what you have sent and look into your city's specific rules.</p>
+                <p class="text-navy-600 text-sm">Fill out the form so we know about your building.</p>
               </div>
               <div class="flex items-start gap-3">
                 <div class="w-6 h-6 bg-navy-500 text-white text-xs font-bold rounded-full flex items-center justify-center shrink-0 mt-0.5">2</div>
-                <p class="text-navy-600 text-sm">A quick 15-minute call to chat about your building, your timeline, and any questions.</p>
+                <p class="text-navy-600 text-sm">Pick a time for a quick 30-minute call on the next screen.</p>
               </div>
               <div class="flex items-start gap-3">
                 <div class="w-6 h-6 bg-navy-500 text-white text-xs font-bold rounded-full flex items-center justify-center shrink-0 mt-0.5">3</div>
@@ -208,36 +224,156 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <!-- CALENDLY SECTION -->
-  <section id="calendly" class="bg-slate-50 py-20 border-t border-slate-200">
-    <div class="max-w-3xl mx-auto px-6 text-center">
-      <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">Pick a Time That Works for You</h2>
-      <p class="text-navy-500 mb-8">Our intro calls are about 15 minutes -- just enough time to understand your situation and figure out how we can help.</p>
-
-      <!-- Calendly placeholder -->
-      <div class="bg-white rounded-xl border-2 border-dashed border-slate-300 p-12">
-        <p class="text-navy-400 text-sm mb-2">Calendly embed goes here</p>
-        <p class="text-navy-300 text-xs">Replace this with your Calendly scheduling widget:<br/>
-          <code class="text-xs bg-slate-100 px-2 py-1 rounded">&lt;div class="calendly-inline-widget" data-url="https://calendly.com/YOUR_LINK"&gt;&lt;/div&gt;</code>
-        </p>
+  <!-- STEP 2: CALENDLY SCHEDULING (hidden by default) -->
+  <section id="step2" class="bg-white hidden">
+    <!-- Success banner -->
+    <div class="bg-green-50 border-b border-green-200 py-4">
+      <div class="max-w-6xl mx-auto px-6 flex items-center gap-3">
+        <svg class="w-5 h-5 text-green-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <p class="text-green-800 text-sm font-medium">Got your details -- now pick a time that works for you.</p>
+        <span class="ml-auto text-green-600 text-xs">Prefer not to schedule now? <a href="/" class="underline hover:text-green-800">Return home</a> -- we will email you within one business day.</span>
       </div>
+    </div>
+
+    <!-- Calendly embed -- full width, near-full viewport height -->
+    <div id="calendly-embed" style="width: 100%; height: calc(100vh - 120px);">
+      <!-- Calendly widget injected here by JavaScript -->
+    </div>
+  </section>
+
+  <style>
+    /* Force Calendly iframe to fill its container */
+    #calendly-embed iframe {
+      width: 100% !important;
+      height: 100% !important;
+      border: none;
+    }
+  </style>
+
+  <!-- TEST MODE RESULTS (only visible with ?test=true) -->
+  <section id="test-results" class="hidden bg-yellow-50 border-t-4 border-yellow-400 py-8">
+    <div class="max-w-4xl mx-auto px-6">
+      <h3 class="font-heading text-lg font-bold text-yellow-800 mb-2">Test Mode -- Form Submission Data</h3>
+      <p class="text-yellow-700 text-sm mb-4">This panel is only visible when <code class="bg-yellow-100 px-1 rounded">?test=true</code> is in the URL. It shows what would be submitted.</p>
+      <pre id="test-output" class="bg-white border border-yellow-200 rounded-lg p-4 text-sm text-navy-800 overflow-x-auto whitespace-pre-wrap"></pre>
     </div>
   </section>
 
 </BaseLayout>
 
+<!-- Calendly widget script -->
+<script is:inline src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
 <script>
-  // Simple form handling with success state
   const form = document.getElementById('contact-form');
-  const success = document.getElementById('form-success');
+  const step1 = document.getElementById('step1');
+  const step2 = document.getElementById('step2');
+  const step1Indicator = document.getElementById('step1-indicator');
+  const step2Indicator = document.getElementById('step2-indicator');
+  const submitBtn = document.getElementById('submit-btn');
+  const formError = document.getElementById('form-error');
+  const testResults = document.getElementById('test-results');
+  const testOutput = document.getElementById('test-output');
+  const calendlyEmbed = document.getElementById('calendly-embed');
+
+  const isTestMode = new URLSearchParams(window.location.search).has('test');
+
+  // Show test panel if in test mode
+  if (isTestMode && testResults) {
+    testResults.classList.remove('hidden');
+  }
 
   form?.addEventListener('submit', async (e) => {
-    // If using Formspree, let it handle the submission naturally
-    // For a custom handler, uncomment below:
-    // e.preventDefault();
-    // const data = new FormData(form);
-    // await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
-    // form.classList.add('hidden');
-    // success?.classList.remove('hidden');
+    e.preventDefault();
+
+    const formData = new FormData(form);
+    const name = formData.get('name') || '';
+    const email = formData.get('email') || '';
+
+    // Show loading state
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `
+        <svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>
+        Submitting...
+      `;
+    }
+
+    // Build test output
+    if (isTestMode && testOutput) {
+      const data = {};
+      formData.forEach((val, key) => { if (key !== 'bot-field') data[key] = val; });
+      testOutput.textContent = JSON.stringify(data, null, 2);
+    }
+
+    // Submit to Netlify Forms
+    try {
+      formData.append('form-name', 'contact-form');
+
+      const response = await fetch('/contact/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(formData).toString(),
+      });
+
+      // In local dev, Netlify Forms may not fully work (returns 500 or redirect).
+      // In production on Netlify, it returns 200. Log but don't block the user.
+      if (!response.ok) {
+        console.warn(`Form POST returned ${response.status} -- may be expected in local dev.`);
+      }
+
+      // Transition to Step 2
+      step1?.classList.add('hidden');
+      step2?.classList.remove('hidden');
+
+      // Update step indicators
+      if (step1Indicator) {
+        step1Indicator.querySelector('span')?.classList.replace('bg-navy-500', 'bg-green-500');
+        step1Indicator.classList.replace('text-navy-700', 'text-green-700');
+      }
+      if (step2Indicator) {
+        step2Indicator.querySelector('span')?.classList.replace('bg-slate-200', 'bg-navy-500');
+        step2Indicator.querySelector('span')?.classList.replace('text-slate-500', 'text-white');
+        step2Indicator.classList.replace('text-slate-400', 'text-navy-700');
+        step2Indicator.classList.add('font-semibold');
+      }
+
+      // Load Calendly widget with prefilled name and email
+      if (calendlyEmbed && window.Calendly) {
+        window.Calendly.initInlineWidget({
+          url: 'https://calendly.com/gb-alertenergy/30min?hide_gdpr_banner=1',
+          parentElement: calendlyEmbed,
+          prefill: {
+            name: name,
+            email: email,
+          },
+        });
+      } else if (calendlyEmbed) {
+        // Fallback if Calendly JS hasn't loaded yet
+        const encodedName = encodeURIComponent(name);
+        const encodedEmail = encodeURIComponent(email);
+        calendlyEmbed.innerHTML = `
+          <div class="calendly-inline-widget" data-url="https://calendly.com/gb-alertenergy/30min?hide_gdpr_banner=1&name=${encodedName}&email=${encodedEmail}" style="width:100%;height:100%;"></div>
+        `;
+      }
+
+      // Scroll to step 2
+      step2?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    } catch (err) {
+      console.error('Form submission error:', err);
+      formError?.classList.remove('hidden');
+
+      // Reset button
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = `
+          Next -- Schedule a Call
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        `;
+      }
+    }
   });
 </script>

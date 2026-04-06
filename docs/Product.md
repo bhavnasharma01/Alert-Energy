@@ -39,9 +39,11 @@ The website serves as the primary lead generation tool for Alert Energy's "compl
 ## Phased Roadmap
 
 ### Phase 1 -- Launch (Current)
-- 4-page static site: Home, Benchmarking, About, Contact
+- 5-page static site: Home, Services, Benchmarking, About, Contact
 - Dynamic compliance deadline countdown
-- Contact form (Formspree) + Calendly booking
+- Two-step contact flow: intake form + Calendly scheduling
+- Netlify Forms for email notifications to gb@alertenergy.net
+- Google Sheets integration for intake form logging
 - Deploy to Netlify at alertenergy.net
 
 ### Phase 2 -- Expand (4-6 weeks post-launch)
@@ -52,7 +54,6 @@ The website serves as the primary lead generation tool for Alert Energy's "compl
 
 ### Phase 3 -- Grow (As business develops)
 - Compliance Risk Scorecard (interactive lead-gen tool)
-- Full services page for broader offering
 - Client portal for filing status tracking
 - Resource library with downloadable guides
 
@@ -60,13 +61,24 @@ The website serves as the primary lead generation tool for Alert Energy's "compl
 
 - No em dashes -- use double hyphens or rewrite
 - Use "we" voice (not "they" or "the firm")
+- Warm, approachable tone (not stiff corporate)
+- "Energy Management Partners" not just "Energy Partners"
 - Reference client names near CTAs for trust signals
 - City-specific content should demonstrate local knowledge
 - Technical terms (M&V, IPMVP, BEPS, EWRB, EGPS) used but briefly explained
 - Connect benchmarking back to broader value: "first step in understanding your building's energy health"
+- Keep city references generic ("cities across NA") not specific list
+- Include "data verification" alongside "filing" in service descriptions
 
 ## Lead Capture Strategy
 
-Two complementary paths:
-1. **Contact form** -- Structured lead info (name, email, city, building size, compliance status) submitted via Formspree
-2. **Calendly** -- Self-service booking for 15-minute compliance review calls
+Two-step integrated flow:
+1. **Intake form** -- Structured lead info (name, email, phone, company, city, building size, compliance status, message) submitted via Netlify Forms. Data emailed to Gregory and logged to Google Sheets.
+2. **Calendly scheduling** -- Inline embedded widget for 30-minute intro calls. Pre-filled with form data (name, email). Calendar invites sent to both parties automatically.
+
+### Intake Data Tracking
+
+All form submissions are logged to a Google Sheet ("Alert Energy - Intake Forms") with columns:
+Timestamp, Full Name, Email, Phone, Company/Property, Building Location, Building Size, Compliance Status, Message, Calendly Booked, Notes
+
+Gregory can review leads in the Google Sheet before calls, or via the email notifications.
