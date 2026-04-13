@@ -107,17 +107,34 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                 </select>
               </div>
               <div>
-                <label for="compliance-status" class="block text-sm font-medium text-navy-700 mb-2">Where are you with benchmarking?</label>
-                <select id="compliance-status" name="compliance_status"
+                <label for="service-interest" class="block text-sm font-medium text-navy-700 mb-2">How can we help you?</label>
+                <select id="service-interest" name="service_interest"
                   class="w-full px-4 py-3 border border-slate-300 rounded-lg text-navy-800 focus:ring-2 focus:ring-navy-400 focus:border-navy-400 outline-none transition-colors bg-white">
-                  <option value="">Select status</option>
-                  <option value="first-time">First-time filer</option>
-                  <option value="filed-before">Filed before, need help this year</option>
-                  <option value="unsure">Not sure if previous filings are accurate</option>
-                  <option value="overdue">Behind on benchmarking compliance / overdue</option>
-                  <option value="not-applicable">Not applicable -- I'm looking for other energy services</option>
+                  <option value="">Select a service</option>
+                  <option value="benchmarking">Government regulated benchmarking</option>
+                  <option value="tenant-comfort">Tenant comfort issues</option>
+                  <option value="energy-costs">Energy costs out of control</option>
+                  <option value="energy-audit">Energy audit</option>
+                  <option value="bill-management">Utility bill management</option>
+                  <option value="mv">Measurement and verification</option>
+                  <option value="design">Design services</option>
+                  <option value="commissioning">Commissioning</option>
+                  <option value="other">Other</option>
                 </select>
               </div>
+            </div>
+
+            <!-- Benchmarking follow-up (shown only when benchmarking is selected) -->
+            <div id="benchmarking-followup" class="hidden">
+              <label for="compliance-status" class="block text-sm font-medium text-navy-700 mb-2">Where are you with benchmarking?</label>
+              <select id="compliance-status" name="compliance_status"
+                class="w-full px-4 py-3 border border-slate-300 rounded-lg text-navy-800 focus:ring-2 focus:ring-navy-400 focus:border-navy-400 outline-none transition-colors bg-white">
+                <option value="">Select status</option>
+                <option value="first-time">First-time filer</option>
+                <option value="filed-before">Filed before, need help this year</option>
+                <option value="unsure">Not sure if previous filings are accurate</option>
+                <option value="overdue">Behind on benchmarking compliance / overdue</option>
+              </select>
             </div>
 
             <div>
@@ -130,7 +147,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             <div class="flex items-center gap-4">
               <button type="submit" id="submit-btn"
                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-navy-500 text-white font-semibold rounded-lg hover:bg-navy-600 transition-colors text-lg">
-                Next -- Schedule a Call
+                Next: Schedule a Call
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
               </button>
             </div>
@@ -232,8 +249,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <svg class="w-5 h-5 text-green-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
         </svg>
-        <p class="text-green-800 text-sm font-medium">Got your details -- now pick a time that works for you.</p>
-        <span class="ml-auto text-green-600 text-xs">Prefer not to schedule now? <a href="/" class="underline hover:text-green-800">Return home</a> -- we will email you within one business day.</span>
+        <p class="text-green-800 text-sm font-medium">Got your details. Now pick a time that works for you.</p>
+        <span class="ml-auto text-green-600 text-xs">Prefer not to schedule now? <a href="/" class="underline hover:text-green-800">Return home</a> and we will email you within one business day.</span>
       </div>
     </div>
 
@@ -279,6 +296,20 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   const calendlyEmbed = document.getElementById('calendly-embed');
 
   const isTestMode = new URLSearchParams(window.location.search).has('test');
+  const serviceSelect = document.getElementById('service-interest');
+  const benchmarkingFollowup = document.getElementById('benchmarking-followup');
+
+  // Show benchmarking follow-up only when benchmarking is selected
+  serviceSelect?.addEventListener('change', () => {
+    if (serviceSelect.value === 'benchmarking') {
+      benchmarkingFollowup?.classList.remove('hidden');
+    } else {
+      benchmarkingFollowup?.classList.add('hidden');
+      // Clear the compliance status when switching away
+      const complianceSelect = document.getElementById('compliance-status');
+      if (complianceSelect) complianceSelect.value = '';
+    }
+  });
 
   // Show test panel if in test mode
   if (isTestMode && testResults) {
@@ -370,7 +401,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.innerHTML = `
-          Next -- Schedule a Call
+          Next: Schedule a Call
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
         `;
       }

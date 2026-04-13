@@ -37,7 +37,18 @@ const STATUS_LABELS = {
   'filed-before': 'Filed before, need help this year',
   unsure: 'Not sure if previous filings are accurate',
   overdue: 'Behind on benchmarking compliance / overdue',
-  'not-applicable': 'Not applicable -- looking for other energy services',
+};
+
+const SERVICE_LABELS = {
+  benchmarking: 'Government regulated benchmarking',
+  'tenant-comfort': 'Tenant comfort issues',
+  'energy-costs': 'Energy costs out of control',
+  'energy-audit': 'Energy audit',
+  'bill-management': 'Utility bill management',
+  mv: 'Measurement and verification',
+  design: 'Design services',
+  commissioning: 'Commissioning',
+  other: 'Other',
 };
 
 // --- Handler (supports both Netlify Functions v1 event and v2 Request) ---
@@ -96,6 +107,7 @@ export default async function handler(eventOrRequest) {
       building_size: SIZE_LABELS[data.building_size] || data.building_size || '',
       compliance_status: STATUS_LABELS[data.compliance_status] || data.compliance_status || '',
       message: data.message || '',
+      service_interest: SERVICE_LABELS[data.service_interest] || data.service_interest || '',
     };
 
     const res = await fetch(appsScriptUrl, {

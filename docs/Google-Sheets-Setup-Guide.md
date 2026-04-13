@@ -11,7 +11,7 @@ The integration is fully operational as of 2026-04-06. No further setup needed.
 - **Google Sheet**: "Alert Energy - Intake Forms"
 - **Sheet ID**: `1mvv-glcRSBcPT6W2J6MBF9ihOuXsoU1GMrdeO1pfSMI`
 - **Sheet URL**: https://docs.google.com/spreadsheets/d/1mvv-glcRSBcPT6W2J6MBF9ihOuXsoU1GMrdeO1pfSMI/edit
-- **Columns**: Timestamp, Full Name, Email, Phone, Company / Property, Building Location, Building Size, Compliance Status, Message, Calendly Booked, Notes
+- **Columns**: Timestamp, Full Name, Email, Phone, Company / Property, Building Location, Building Size, Compliance Status, Message, Service Interest, Calendly Booked, Notes
 - **Integration method**: Google Apps Script (not service account -- org policy blocks key creation)
 - **Apps Script URL**: Hardcoded in `netlify/functions/submission-created.mjs`
 

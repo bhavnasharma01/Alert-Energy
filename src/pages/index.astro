@@ -12,7 +12,7 @@ function daysUntil(dateStr: string): number {
 }
 
 const deadlines = [
-  { city: "Washington, D.C.", date: "May 1, 2026", regulation: "BEPS Compliance", daysLeft: daysUntil("2026-05-01") },
+  { city: "Washington, D.C.", date: "May 1, 2026", regulation: "Benchmarking & BEPS", daysLeft: daysUntil("2026-05-01") },
   { city: "Chicago, IL", date: "June 1, 2026", regulation: "Energy Benchmarking Ordinance", daysLeft: daysUntil("2026-06-01") },
   { city: "Denver, CO", date: "June 1, 2026", regulation: "Energize Denver", daysLeft: daysUntil("2026-06-01") },
   { city: "Vancouver, BC", date: "June 1, 2026", regulation: "Building Benchmark BC", daysLeft: daysUntil("2026-06-01") },
@@ -34,14 +34,17 @@ const deadlines = [
         <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
           Your outsourced energy management team.
         </h1>
-        <p class="text-navy-200 text-lg md:text-xl leading-relaxed mb-10 max-w-2xl">
-          From regulated benchmarking and energy audits to commissioning and M&V -- we handle the energy side so you can focus on running your buildings. With upcoming benchmarking deadlines approaching, now is a good time to talk.
+        <p class="text-navy-200 text-lg md:text-xl leading-relaxed mb-6 max-w-2xl">
+          From regulated benchmarking and energy audits to commissioning and M&V, we handle the energy side so you can focus on running your buildings.
         </p>
+        <div class="border-l-2 border-white/40 pl-4 mb-10">
+          <p class="text-navy-100 text-lg">Benchmarking deadlines are approaching. Now is a good time to talk.</p>
+        </div>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/contact" class="inline-flex items-center justify-center px-8 py-4 bg-white text-navy-600 font-semibold rounded-lg hover:bg-navy-50 transition-colors text-lg">
             Let's Talk About Your Building
           </a>
-          <a href="/services" class="inline-flex items-center justify-center px-8 py-4 border-2 border-navy-300 text-navy-200 font-semibold rounded-lg hover:border-white hover:text-white transition-colors text-lg">
+          <a href="/services" class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors text-lg">
             See Our Services
           </a>
         </div>
@@ -66,7 +69,7 @@ const deadlines = [
             </svg>
           </div>
           <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Energy Audits</h3>
-          <p class="text-navy-500 text-sm leading-relaxed mb-4">Comprehensive ASHRAE-level audits that find real savings.</p>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Ranging from data-driven virtual audits to comprehensive ASHRAE-level audits that find real savings.</p>
           <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
             Learn more
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
@@ -80,11 +83,8 @@ const deadlines = [
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
             </svg>
           </div>
-          <div class="flex items-center gap-2 mb-2">
-            <h3 class="font-heading text-lg font-bold text-navy-800">Benchmarking & Compliance</h3>
-            <span class="bg-navy-100 text-navy-600 text-xs px-2 py-0.5 rounded-full whitespace-nowrap">Deadline campaign active</span>
-          </div>
-          <p class="text-navy-500 text-sm leading-relaxed mb-4">Regulated filings handled end to end.</p>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Benchmarking & Compliance</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Regulated filings handled end to end. We can also monitor your building or portfolio to manage energy costs and catch system drift early.</p>
           <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
             Learn more
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
@@ -115,7 +115,7 @@ const deadlines = [
             </svg>
           </div>
           <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Measurement & Verification</h3>
-          <p class="text-navy-500 text-sm leading-relaxed mb-4">IPMVP-standard data you can trust.</p>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Utilizing IPMVP to maximize confidence that your systems are performing as expected.</p>
           <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
             Learn more
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
@@ -144,8 +144,8 @@ const deadlines = [
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </div>
-          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Energy Economics</h3>
-          <p class="text-navy-500 text-sm leading-relaxed mb-4">Smarter decisions about how you buy and use energy.</p>
+          <h3 class="font-heading text-lg font-bold text-navy-800 mb-2">Energy Procurement & Bill Management</h3>
+          <p class="text-navy-500 text-sm leading-relaxed mb-4">Smarter decisions about how you buy and use energy, with ongoing bill management to keep costs in check.</p>
           <span class="text-navy-500 text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all">
             Learn more
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
@@ -160,7 +160,7 @@ const deadlines = [
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-10">
         <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">Upcoming Compliance Deadlines</h2>
-        <p class="text-navy-500 max-w-xl mx-auto">Keep track of when your filings are due. We are here to help you stay ahead of every one of these.</p>
+        <p class="text-navy-500 max-w-2xl mx-auto">Many jurisdictions now require building owners to track and report energy and water use. Missing a deadline can mean real penalties and fines. Alert has been helping clients stay ahead of these requirements for over a decade.</p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -199,27 +199,27 @@ const deadlines = [
       </div>
 
       <div class="grid md:grid-cols-2 gap-6">
-        <!-- James -->
+        <!-- William -->
         <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
           <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">$200K recovered in utility costs</span>
           <blockquote class="text-navy-600 leading-relaxed mb-6">
-            "Alert Energy stepped in and untangled a mess with our metering that let us go back and recover over $200K in utility costs from tenants. They spotted a laundry list of issues with our HVAC and electrical gear just by walking the property -- stuff that wasn't in their contract. Solid crew."
+            "Alert Energy stepped in and untangled a mess with our metering that let us go back and recover over $200K in utility costs from tenants. They spotted a laundry list of issues with our HVAC and electrical gear just by walking the property. Solid crew."
           </blockquote>
           <div>
-            <p class="text-navy-800 font-semibold text-sm">James</p>
-            <p class="text-navy-400 text-sm">Director of Facilities, Las Vegas</p>
+            <p class="text-navy-800 font-semibold text-sm">William</p>
+            <p class="text-navy-400 text-sm">Director of Facilities, New York</p>
           </div>
         </div>
 
-        <!-- David -->
+        <!-- James -->
         <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
-          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Systems still performing after 10+ years</span>
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Full-service energy management for a hotel</span>
           <blockquote class="text-navy-600 leading-relaxed mb-6">
-            "Their collaborative approach with our tenants -- identifying issues and developing mutually agreeable solutions -- was particularly noteworthy. A decade later, the mechanical and solar hot water systems they installed continue to perform reliably."
+            "We were on a district energy system with heating, hot water and chilled water provided to the hotel and our tenants. Alert used meter and BAS data to identify opportunities for us to improve our efficiency and manage our sub metering billing with our tenants. When they visited the building, they found additional opportunities for us to reduce our mechanical and electrical costs. After they left, they took care of our energy and water billing and reporting and informed us when something was off. Highly recommend Alert to address the energy management needs of your building."
           </blockquote>
           <div>
-            <p class="text-navy-800 font-semibold text-sm">David</p>
-            <p class="text-navy-400 text-sm">Building Developer and Owner, Toronto</p>
+            <p class="text-navy-800 font-semibold text-sm">James</p>
+            <p class="text-navy-400 text-sm">Nevada</p>
           </div>
         </div>
 
@@ -235,15 +235,27 @@ const deadlines = [
           </div>
         </div>
 
-        <!-- Daren -->
+        <!-- Joe -->
         <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
-          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Energy savings without compromising heritage character</span>
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Metering and controls untangled</span>
           <blockquote class="text-navy-600 leading-relaxed mb-6">
-            "Our hotel is a unique heritage property offering luxury accommodations. Alert Energy helped us achieve meaningful energy savings while preserving the aesthetic and comfort our guests expect."
+            "Alert untangled a complicated mess with the metering and controls of a recently purchased building. They proposed a solution by recommissioning and upgrading the systems to improve building efficiency and energy cost recovery processes at our facility."
           </blockquote>
           <div>
-            <p class="text-navy-800 font-semibold text-sm">Daren</p>
-            <p class="text-navy-400 text-sm">Director of Operations, Washington DC</p>
+            <p class="text-navy-800 font-semibold text-sm">Joe</p>
+            <p class="text-navy-400 text-sm">SVP of Business Development, Data Center and Government Facilities, Toronto</p>
+          </div>
+        </div>
+
+        <!-- David -->
+        <div class="bg-slate-50 rounded-xl p-8 border border-slate-100">
+          <span class="text-navy-500 text-xs font-semibold bg-navy-50 px-3 py-1 rounded-full mb-4 inline-block">Systems still performing after 10+ years</span>
+          <blockquote class="text-navy-600 leading-relaxed mb-6">
+            "Their collaborative approach with our tenants, identifying issues and developing mutually agreeable solutions, was particularly noteworthy. A decade later, the mechanical and solar hot water systems they installed continue to perform reliably."
+          </blockquote>
+          <div>
+            <p class="text-navy-800 font-semibold text-sm">David</p>
+            <p class="text-navy-400 text-sm">Building Developer and Owner, Toronto</p>
           </div>
         </div>
       </div>
@@ -268,7 +280,7 @@ const deadlines = [
           </div>
           <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We Get the Numbers Right</h3>
           <p class="text-navy-500 leading-relaxed">
-            We use IPMVP standards on every project, which means your data holds up under scrutiny. No shortcuts, no guesswork -- just solid numbers you can rely on.
+            We manage your data to meet the highest standards of energy accounting. No shortcuts, no guesswork. Just solid numbers you can rely on.
           </p>
         </div>
 
@@ -281,7 +293,7 @@ const deadlines = [
           </div>
           <h3 class="font-heading text-xl font-bold text-navy-800 mb-3">We Know the Regulations</h3>
           <p class="text-navy-500 leading-relaxed">
-            Building codes, performance standards, permitting requirements across the US and Canada. We have seen it all, and our trusted network of providers means we can support your building wherever it is.
+            Members of our team were on international M&V advisory boards, and our associates have years of experience within governments, regulatory agencies and the energy sector. Our trusted network of providers means we can support your building wherever it is.
           </p>
         </div>
 
@@ -308,13 +320,13 @@ const deadlines = [
 
       <div class="flex flex-wrap items-center justify-center gap-14 md:gap-20">
         <div class="flex items-center justify-center w-40 h-20">
-          <img src="/logos/westfield.png" alt="Westfield Properties" class="max-h-12 max-w-full w-auto opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="/logos/westfield.png" alt="Westfield Properties" class="max-h-12 max-w-full w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all" />
         </div>
         <div class="flex items-center justify-center w-40 h-20">
-          <img src="/logos/macys.png" alt="Macy's" class="max-h-10 max-w-full w-auto opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="/logos/macys.png" alt="Macy's" class="max-h-10 max-w-full w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all" />
         </div>
         <div class="flex items-center justify-center w-40 h-20">
-          <img src="/logos/mandarin-oriental.png" alt="Mandarin Oriental Hotel Group" class="max-h-16 max-w-full w-auto opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="/logos/mandarin-oriental.png" alt="Mandarin Oriental Hotel Group" class="max-h-16 max-w-full w-auto opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all" />
         </div>
       </div>
     </div>
@@ -347,7 +359,7 @@ const deadlines = [
           <div class="w-10 h-10 bg-navy-500 text-white font-bold rounded-full flex items-center justify-center mb-4">3</div>
           <h3 class="font-semibold text-navy-800 mb-2">We Do the Work</h3>
           <p class="text-navy-500 text-sm leading-relaxed">
-            Whether it is filing benchmarking reports, conducting audits, or designing upgrades -- we handle it.
+            Whether it is filing benchmarking reports, conducting audits, or designing upgrades, we handle it.
           </p>
         </div>
         <div class="relative">

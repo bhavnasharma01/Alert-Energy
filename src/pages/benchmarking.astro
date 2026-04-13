@@ -99,14 +99,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             </div>
             <div>
               <h3 class="font-heading text-xl font-bold text-navy-800 mb-2">Washington, D.C.</h3>
-              <p class="text-navy-500 text-sm font-semibold mb-3">Deadline: May 1, 2026 | <a href="https://doee.dc.gov/service/building-energy-performance-standards-beps" target="_blank" rel="noopener" class="hover:underline">BEPS Compliance</a></p>
-              <p class="text-navy-600 leading-relaxed">
-                DC has moved beyond simple reporting into Building Energy Performance Standards (BEPS).
-                This means benchmarking is no longer just a disclosure exercise -- it sets the foundation
-                for mandatory performance targets. We ensure your DC benchmarking not only meets the
-                immediate filing requirement but positions you correctly for BEPS compliance and avoids
-                costly surprises down the road.
-              </p>
+              <p class="text-navy-500 text-sm font-semibold mb-3">Deadline: May 1, 2026 | <a href="https://doee.dc.gov/service/building-energy-performance-standards-beps" target="_blank" rel="noopener" class="hover:underline">Benchmarking & BEPS</a></p>
+
+              <div class="space-y-4">
+                <div class="bg-slate-50 rounded-lg p-4 border border-slate-100">
+                  <p class="text-navy-800 font-semibold text-sm mb-1">Benchmarking (buildings over 10,000 sqft)</p>
+                  <p class="text-navy-600 text-sm leading-relaxed">
+                    DC requires buildings over 10,000 square feet to benchmark and report energy and water usage annually. We have been helping building owners in DC since 2014, and we handle the full process from utility data collection through submission.
+                  </p>
+                </div>
+                <div class="bg-slate-50 rounded-lg p-4 border border-slate-100">
+                  <p class="text-navy-800 font-semibold text-sm mb-1">BEPS (buildings over 50,000 sqft)</p>
+                  <p class="text-navy-600 text-sm leading-relaxed">
+                    DC has moved beyond simple reporting into Building Energy Performance Standards (BEPS) for larger buildings. This means benchmarking is no longer just a disclosure exercise. It sets the foundation for mandatory performance targets. We ensure your DC benchmarking meets the immediate filing requirement and positions you correctly for BEPS compliance.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -124,9 +132,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <p class="text-navy-500 text-sm font-semibold mb-3">Deadline: June 1, 2026 | <a href="https://www.chicago.gov/city/en/progs/env/building-energy-benchmarking---transparency.html" target="_blank" rel="noopener" class="hover:underline">Energy Benchmarking Ordinance (Ch. 18-4)</a></p>
               <p class="text-navy-600 leading-relaxed">
                 Chicago is unique in requiring an accredited professional to verify benchmarking data.
-                It is not enough to simply submit -- the data must be certified. We handle the full
-                process from data collection through professional verification, ensuring your filing
-                meets the Ordinance requirements and withstands city review.
+                It is not enough to simply submit. The data must be certified. Our team includes qualified professionals who can perform these verifications, and we handle the full process from data collection through professional verification, ensuring your filing meets the Ordinance requirements and withstands city review.
               </p>
             </div>
           </div>
@@ -167,7 +173,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <p class="text-navy-600 leading-relaxed">
                 Vancouver's reporting requirements sit within a broader provincial framework that is
                 evolving alongside Canada's National Energy Code for Buildings (NECB). We bring
-                cross-border expertise, understanding both the municipal disclosure requirements and
+                continent-wide expertise, understanding both the municipal disclosure requirements and
                 the larger national policy direction that will shape future obligations.
               </p>
             </div>
@@ -203,17 +209,19 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-14">
         <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy-800 mb-3">What Makes Us Different</h2>
-        <p class="text-navy-500 max-w-2xl mx-auto">We are not the cheapest option out there, but here is why our clients stick with us.</p>
+        <p class="text-navy-500 max-w-2xl mx-auto">Here is what our clients value about working with us.</p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
         <div class="p-8 border border-slate-200 rounded-xl">
-          <div class="w-10 h-10 bg-navy-50 text-navy-500 rounded-lg flex items-center justify-center mb-4 font-bold">M&V</div>
+          <div class="w-10 h-10 bg-navy-50 text-navy-500 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </div>
           <h3 class="font-semibold text-navy-800 text-lg mb-3">We Actually Check the Numbers</h3>
           <p class="text-navy-500 text-sm leading-relaxed">
-            A lot of firms just enter data and hit submit. We are M&V specialists who apply IPMVP
-            standards to every project. That means your numbers are solid and tell the real story
-            of how your building is performing.
+            A lot of firms just enter data and hit submit. We have monitoring systems in place to help you remain aware when costs are rising. We check the numbers and we are watching your meters, backed by our M&V expertise.
           </p>
         </div>
 
@@ -267,30 +275,30 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <tbody class="divide-y divide-slate-100">
             <tr>
               <td class="px-6 py-4 text-navy-700 text-sm"><a href="/services#benchmarking" class="text-navy-500 hover:text-navy-600 underline">Regulated Benchmarking</a></td>
-              <td class="px-6 py-4 text-navy-500 text-sm">Energy Systems Planning</td>
+              <td class="px-6 py-4 text-navy-500 text-sm"><a href="/services#energy-efficiency" class="text-navy-500 hover:text-navy-600 underline">Energy Systems Planning</a></td>
             </tr>
             <tr class="bg-slate-50">
-              <td class="px-6 py-4 text-navy-700 text-sm">Utility Bill Analysis</td>
+              <td class="px-6 py-4 text-navy-700 text-sm"><a href="/services#energy-economics" class="text-navy-500 hover:text-navy-600 underline">Utility Bill Analysis</a></td>
               <td class="px-6 py-4 text-navy-500 text-sm"><a href="/services#energy-economics" class="text-navy-500 hover:text-navy-600 underline">Program Design & Evaluation (EM&V)</a></td>
             </tr>
             <tr>
               <td class="px-6 py-4 text-navy-700 text-sm"><a href="/services#measurement-verification" class="text-navy-500 hover:text-navy-600 underline">M&V / Metering</a></td>
-              <td class="px-6 py-4 text-navy-500 text-sm">Design & Project Management</td>
+              <td class="px-6 py-4 text-navy-500 text-sm"><a href="/services#energy-efficiency" class="text-navy-500 hover:text-navy-600 underline">Design & Project Management</a></td>
             </tr>
             <tr class="bg-slate-50">
               <td class="px-6 py-4 text-navy-700 text-sm"><a href="/services#energy-audits" class="text-navy-500 hover:text-navy-600 underline">Energy Auditing</a></td>
               <td class="px-6 py-4 text-navy-500 text-sm"><a href="/services#commissioning" class="text-navy-500 hover:text-navy-600 underline">Commissioning & Testing</a></td>
             </tr>
             <tr>
-              <td class="px-6 py-4 text-navy-700 text-sm">Regulatory Compliance</td>
-              <td class="px-6 py-4 text-navy-500 text-sm"><a href="/services#energy-economics" class="text-navy-500 hover:text-navy-600 underline">Procurement Design & Energy Economics</a></td>
+              <td class="px-6 py-4 text-navy-700 text-sm"><a href="/services#benchmarking" class="text-navy-500 hover:text-navy-600 underline">Regulatory Compliance</a></td>
+              <td class="px-6 py-4 text-navy-500 text-sm"><a href="/services#energy-economics" class="text-navy-500 hover:text-navy-600 underline">Energy Procurement & Bill Management</a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <p class="text-center text-navy-400 text-sm mt-6">
-        Curious how your benchmarking data can drive your next energy project? Just ask -- we love talking about this stuff.
+        Curious how your benchmarking data can drive your next energy project? Just ask. We love talking about this stuff.
       </p>
     </div>
   </section>
@@ -314,7 +322,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         Not sure if your last filing was right?
       </h2>
       <p class="text-navy-200 text-lg mb-8">
-        No worries -- grab a 30-minute call with us. We will take a look at your last submission and give you an honest assessment.
+        No worries. Grab a 30-minute call with us and we will take a look at your last submission and give you an honest assessment.
       </p>
       <a href="/contact" class="inline-flex items-center px-8 py-4 bg-white text-navy-600 font-semibold rounded-lg hover:bg-navy-50 transition-colors text-lg">
         Let's Have a Look
