@@ -14,9 +14,50 @@ const { title, description = "Alert Energy - Expert energy consulting since 2014
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content={description} />
   <title>{title}</title>
+  <link rel="canonical" href={`https://alertenergy.net${Astro.url.pathname}`} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={`https://alertenergy.net${Astro.url.pathname}`} />
+  <meta property="og:site_name" content="Alert Energy" />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Alert Energy",
+    "description": "Building energy benchmarking, energy audits, commissioning, measurement and verification, and energy management services for commercial buildings across North America.",
+    "url": "https://alertenergy.net",
+    "telephone": "+1-844-253-7836",
+    "email": "info@alertenergy.net",
+    "foundingDate": "2014",
+    "sameAs": ["https://www.linkedin.com/company/alert-energy/"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Toronto",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Washington, D.C." },
+      { "@type": "City", "name": "Chicago" },
+      { "@type": "City", "name": "Denver" },
+      { "@type": "City", "name": "Vancouver" },
+      { "@type": "City", "name": "Toronto" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Energy Management Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Building Energy Benchmarking", "description": "Regulated energy benchmarking and compliance filing for commercial buildings" }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Energy Audits", "description": "Virtual and ASHRAE-level energy audits for commercial buildings" }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Measurement and Verification", "description": "IPMVP-standard measurement and verification services" }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Building Commissioning", "description": "New construction and retro-commissioning services" }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Energy Procurement and Bill Management", "description": "Energy procurement strategy and utility bill management" }}
+      ]
+    }
+  })} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body class="font-body text-navy-800 bg-white antialiased">
 
@@ -33,6 +74,7 @@ const { title, description = "Alert Energy - Expert energy consulting since 2014
         <a href="/services" class="text-sm font-medium text-navy-600 hover:text-navy-800 transition-colors">Services</a>
         <a href="/benchmarking" class="text-sm font-medium text-navy-600 hover:text-navy-800 transition-colors">Benchmarking</a>
         <a href="/about" class="text-sm font-medium text-navy-600 hover:text-navy-800 transition-colors">About</a>
+        <a href="/blog" class="text-sm font-medium text-navy-600 hover:text-navy-800 transition-colors">Insights</a>
         <a href="tel:+18442537836" class="text-sm font-medium text-navy-600 hover:text-navy-800 transition-colors">1-844-ALERT-EN</a>
         <a href="/contact" class="inline-flex items-center px-5 py-2.5 bg-navy-500 text-white text-sm font-semibold rounded-lg hover:bg-navy-600 transition-colors">
           Get in Touch
@@ -54,6 +96,7 @@ const { title, description = "Alert Energy - Expert energy consulting since 2014
         <a href="/services" class="block text-sm font-medium text-navy-600 hover:text-navy-800">Services</a>
         <a href="/benchmarking" class="block text-sm font-medium text-navy-600 hover:text-navy-800">Benchmarking</a>
         <a href="/about" class="block text-sm font-medium text-navy-600 hover:text-navy-800">About</a>
+        <a href="/blog" class="block text-sm font-medium text-navy-600 hover:text-navy-800">Insights</a>
         <a href="tel:+18442537836" class="block text-sm font-medium text-navy-600 hover:text-navy-800">1-844-ALERT-EN</a>
         <a href="/contact" class="block text-center px-5 py-2.5 bg-navy-500 text-white text-sm font-semibold rounded-lg hover:bg-navy-600">
           Get in Touch
@@ -75,7 +118,7 @@ const { title, description = "Alert Energy - Expert energy consulting since 2014
           <div class="mb-4">
             <img src="/alert_energy_logo.png" alt="Alert Energy" class="h-10 w-auto brightness-0 invert" />
           </div>
-          <p class="text-navy-300 text-sm leading-relaxed max-w-md">
+          <p class="text-navy-200 text-sm leading-relaxed max-w-md">
             Your outsourced energy management team since 2014. We handle the energy side
             so you can focus on running your buildings.
           </p>
@@ -102,6 +145,7 @@ const { title, description = "Alert Energy - Expert energy consulting since 2014
             <li><a href="tel:+18442537836" class="hover:text-white transition-colors">1-844-ALERT-EN (253-7836)</a></li>
             <li><a href="mailto:info@alertenergy.net" class="hover:text-white transition-colors">info@alertenergy.net</a></li>
             <li><a href="/contact" class="hover:text-white transition-colors">Book a Review</a></li>
+            <li><a href="https://www.linkedin.com/company/alert-energy/" target="_blank" rel="noopener" class="hover:text-white transition-colors">LinkedIn</a></li>
           </ul>
         </div>
       </div>

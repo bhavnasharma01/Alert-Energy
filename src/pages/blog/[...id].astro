@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({
+    params: { id: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<BaseLayout title={`${post.data.title} | Alert Energy`} description={post.data.description}>
+
+  <section class="bg-navy-500 py-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <a href="/blog" class="text-navy-200 text-sm hover:text-white transition-colors mb-4 inline-flex items-center gap-1">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+        Back to all articles
+      </a>
+      <h1 class="font-heading text-2xl md:text-4xl font-bold text-white leading-tight mt-4 mb-4">
+        {post.data.title}
+      </h1>
+      <p class="text-navy-200 text-sm">
+        {new Date(post.data.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} · {post.data.author}
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-16">
+    <div class="max-w-3xl mx-auto px-6">
+      <article class="prose prose-navy max-w-none prose-headings:font-heading prose-headings:text-navy-800 prose-p:text-navy-600 prose-p:leading-relaxed prose-a:text-navy-500 prose-a:underline prose-li:text-navy-600 prose-strong:text-navy-800">
+        <Content />
+      </article>
+    </div>
+  </section>
+
+  <section class="bg-navy-500 py-16">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="font-heading text-2xl md:text-3xl font-bold text-white mb-4">
+        Need help with your building?
+      </h2>
+      <p class="text-navy-200 text-lg mb-8">
+        Book a free 30-minute consultation with our team.
+      </p>
+      <a href="/contact" class="inline-flex items-center px-8 py-4 bg-white text-navy-600 font-semibold rounded-lg hover:bg-navy-50 transition-colors text-lg">
+        Book a Free Consultation
+      </a>
+    </div>
+  </section>
+
+</BaseLayout>
